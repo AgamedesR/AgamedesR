@@ -23,6 +23,7 @@ Acredito que dominar a lógica é mais importante do que apenas aprender sintaxe
   <tr>
     <td><img alt="Python" height="40" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg"></td>
     <td><img alt="Django" height="40" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/django/django-plain.svg"></td>
+    <td><img alt="FastAPI" height="40" width="40" src="https://simpleicons.org"></td>
     <td><img alt="HTML" height="40" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg"></td>
     <td><img alt="CSS" height="40" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg"></td>
   </tr>
