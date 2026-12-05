@@ -54,5 +54,5 @@ Se quiser acompanhar meus projetos, conteúdos ou entrar em contato comigo, voc�
 
 ---
 
-## 🌎 Voçe Pode Mudar o Idioma:
+## 🌎 Mudar o Idioma:
 <img src="https://flagcdn.com/w20/us.png"> English Version: [English](README-en.md)
